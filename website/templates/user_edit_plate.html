@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Edit Plate{% endblock %}
+
+{% block content %}
+<h2 align="center">Edit Plate</h2>
+<form method="POST">
+  <div class="form-group">
+    <label for="plate">Plate</label>
+    <input type="text" name="plate" id="plate" class="form-control" value="{{ plate.data }}">
+  </div>
+  <div align="center">
+    <button type="submit" class="btn btn-success">Update</button>
+    <a href="{{ url_for('views.home') }}" class="btn btn-secondary">Cancel</a>
+  </div>
+</form>
+{% endblock %}
